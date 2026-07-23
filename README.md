@@ -290,14 +290,3 @@ Convex dashboard environment variables (set automatically via `bunx auth secret`
 | Peer dependency conflict on install | Use `bun install --legacy-peer-deps` |
 
 ---
-
-## License
-
-MIT — built for educational and commercial use.
-
----
-
-Built with ❤️ using [Next.js](https://nextjs.org), [Convex](https://convex.dev), and [shadcn/ui](https://ui.shadcn.com)
-=======
-# Construction-Resource-Management-System
->>>>>>> 88a3e18e2c619f1b79f716ce1fe613fa7c754b90
