@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ConStruck — Construction Material Inventory & Supplier Management System
 
 A full-stack, real-time construction material management platform built with Next.js 15, Convex, and TypeScript. Manages inventory, purchase orders, supplier relationships, invoices, and project tracking across four role-based user types.
@@ -297,3 +298,6 @@ MIT — built for educational and commercial use.
 ---
 
 Built with ❤️ using [Next.js](https://nextjs.org), [Convex](https://convex.dev), and [shadcn/ui](https://ui.shadcn.com)
+=======
+# Construction-Resource-Management-System
+>>>>>>> 88a3e18e2c619f1b79f716ce1fe613fa7c754b90
